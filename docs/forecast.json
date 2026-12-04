@@ -1,3 +1,20 @@
 {
-  "ready": false
+  "ready": true,
+  "anchor": 25698.9,
+  "anchor_text": "25,699",
+  "anchor_day": "2026-12-04",
+  "due": "2026-12-07",
+  "due_label": "Monday 7 Dec",
+  "gap": "the next cash close, after the break",
+  "mu": 0.0,
+  "sigma": 215.64,
+  "low": 25327.65,
+  "high": 26070.15,
+  "low_text": "25,328",
+  "high_text": "26,070",
+  "signed": false,
+  "coverage": "90% of the last 80 past checks finished inside a range this wide.",
+  "center": "The middle stays on the last close until 60 new closes beat a no-change guess by 15 points.",
+  "record": "On this version, 31 closes were checked, with a typical miss of 213.",
+  "signed_line": ""
 }
